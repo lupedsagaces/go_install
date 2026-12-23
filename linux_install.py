@@ -11,7 +11,7 @@ def get_latest_go_version():
         raise Exception(f"Failed to load page {url}")
 
     tree = html.fromstring(response.content)
-    xpath = '/html/body/main/article/div[1]/a[4]/div[3]/span'
+    xpath = '/html/body/main/article/div[1]/a[3]/div[3]/span'
     download_span = tree.xpath(xpath)
 
     if not download_span:
